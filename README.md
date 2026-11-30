@@ -17,7 +17,7 @@
 ## About
 
 - IT infrastructure apprentice, learning systems and software development in parallel.
-- I run an **Ubuntu Server 24.04 LTS** environment and self-host my own site at [famsalvade.com](https://famsalvade.com).
+- I run an **Ubuntu Server 24.04 LTS** environment and self-host a bunch of OpenSource projects.
 - A lot of what I learn comes from building things and keeping them running: web apps, remote access, DNS, TLS, and the fixes when something breaks.
 - Interested in **AI &amp; LLM integration** and in automating the boring parts of sysadmin work.
 - I participate in team projects with my friends [@sim40702-debug](https://github.com/sim40702-debug) and [@carcifosupr3mo](https://github.com/carcifosupr3mo)
